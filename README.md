@@ -1,4 +1,4 @@
-# readme-gen
+# readme-gen A project that user can generate a readme files 
 
 ## Description
 
